@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+*.map
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+obj/
+
+# Runtime data & backups
+upload/
+backup/
+*.bak
+backup_.sql
+backup_before_migration.sql
+
+# Secrets
+.env
+.env.*
+*.key
